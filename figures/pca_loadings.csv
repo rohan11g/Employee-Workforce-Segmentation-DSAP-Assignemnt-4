@@ -1,0 +1,14 @@
+,PC1,PC2
+Age,0.526,-0.016
+MonthlyIncome,0.421,0.039
+YearsAtCompany,0.55,-0.052
+JobSatisfaction,-0.05,-0.553
+PerformanceRating,0.01,0.735
+WorkLifeBalance,0.004,0.15
+JobInvolvement,-0.025,-0.353
+YearsSinceLastPromotion,0.491,-0.048
+OverTime,0.01,0.014
+Gender_Male,-0.008,-0.013
+Dept_Human Resources,0.007,0.001
+Dept_Research & Development,-0.002,0.019
+Dept_Sales,-0.006,-0.02

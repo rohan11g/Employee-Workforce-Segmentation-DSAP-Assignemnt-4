@@ -1,0 +1,4 @@
+RiskGroup,Employees,Attrition_pct
+Low (0-1 flags),754,11.7
+Medium (2 flags),453,18.5
+High (3+ flags),263,23.6

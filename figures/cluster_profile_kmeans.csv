@@ -1,0 +1,4 @@
+KMeans_Cluster,Employees,Share_%,Avg_Age,Avg_MonthlyIncome,Avg_YearsAtCompany,Avg_JobSatisfaction,Avg_WorkLifeBalance,Avg_JobInvolvement,Avg_PerformanceRating,Avg_YrsSincePromo,OverTime_%,Attrition_%,Segment_Name
+0,867,59.0,33.1,6861.0,3.9,2.85,2.77,2.77,2.97,1.1,25.3,19.1,Early-Career Segment
+1,412,28.0,45.1,10681.0,12.2,2.66,2.77,2.66,3.01,5.0,27.9,9.5,Experienced & Established Employees
+2,191,13.0,36.2,8053.0,5.6,2.62,2.79,2.65,4.0,1.7,33.0,15.2,High-Performing Employees

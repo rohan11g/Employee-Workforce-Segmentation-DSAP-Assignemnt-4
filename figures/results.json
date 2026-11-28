@@ -1,0 +1,73 @@
+{
+  "n_raw_rows": 1475,
+  "n_duplicates": 5,
+  "n_rows_clean": 1470,
+  "missing_before": {
+    "MonthlyIncome": 12,
+    "JobSatisfaction": 9
+  },
+  "n_features": 13,
+  "feature_names": [
+    "Age",
+    "MonthlyIncome",
+    "YearsAtCompany",
+    "JobSatisfaction",
+    "PerformanceRating",
+    "WorkLifeBalance",
+    "JobInvolvement",
+    "YearsSinceLastPromotion",
+    "OverTime",
+    "Gender_Male",
+    "Dept_Human Resources",
+    "Dept_Research & Development",
+    "Dept_Sales"
+  ],
+  "overall_attrition_pct": 15.9,
+  "k_final": 3,
+  "silhouette_kmeans": 0.187,
+  "silhouette_hier": 0.188,
+  "ari_kmeans_vs_hier": 0.6,
+  "chi2_attrition": {
+    "chi2": 19.64275661599614,
+    "p_value": 5.427871982127128e-05,
+    "dof": 2
+  },
+  "pca_explained": [
+    0.2875,
+    0.1186,
+    0.1146,
+    0.1112,
+    0.1051,
+    0.0927,
+    0.0459,
+    0.0422,
+    0.0284,
+    0.0251,
+    0.0215,
+    0.0071,
+    0.0
+  ],
+  "pca_cumulative": [
+    0.2875,
+    0.4061,
+    0.5208,
+    0.632,
+    0.7371,
+    0.8298,
+    0.8756,
+    0.9178,
+    0.9462,
+    0.9713,
+    0.9929,
+    1.0,
+    1.0
+  ],
+  "pca_n_for_80": 6,
+  "pca_n_for_90": 8,
+  "pca2_variance": 0.4061,
+  "cluster_names": {
+    "2": "High-Performing Employees",
+    "1": "Experienced & Established Employees",
+    "0": "Early-Career Segment"
+  }
+}
